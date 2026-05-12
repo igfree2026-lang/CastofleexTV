@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://pl29034398.profitablecpmratenetwork.com/d6/8f/3b/d68f3bbb859818df5a6f982a648d0ec1.js"></script>
+
+    <meta name="pushsdk" content="9433878a9813c588d843b5f2bb72b897">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLACK PINK IPTV - Watch Movies and Series in High Quality</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        :root {
+            --primary: #ff1493;
+            --primary-dark: #c71585;
+            --secondary: #ffc107;
+            --dark: #0a0a0a;
+            --dark-light: #1f1f1f;
+            --gray: #808080;
+            --white: #ffffff;
+            --gradient: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+            --purple-glow: rgba(147, 51, 234, 0.15);
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: 
+                linear-gradient(to bottom, rgba(10, 10, 10, 0.95) 0%, rgba(10, 10, 10, 0.7) 60%, rgba(10, 10, 10, 0.3) 100%),
+                repeating-linear-gradient(
+                    0deg,
+                    transparent 0px,
+                    transparent 30px,
+                    rgba(255, 20, 147, 0.6) 30px,
+                    rgba(255, 20, 147, 0.6) 32px,
+                    transparent 32px,
+                    transparent 60px
+                ),
+                repeating-linear-gradient(
+                    90deg,
+                    transparent 0px,
+                    transparent 30px,
+                    rgba(255, 20, 147, 0.6) 30px,
+                    rgba(255, 20, 147, 0.6) 32px,
+                    transparent 32px,
+                    transparent 60px
+                ),
+                radial-gradient(ellipse at center bottom, transparent 0%, rgba(10, 10, 10, 0.4) 70%, rgba(10, 10, 10, 0.9) 100%),
+                linear-gradient(135deg, rgba(147, 51, 234, 0.08) 0%, transparent 50%, rgba(147, 51, 234, 0.08) 100%);
+            background-position: 0 0, 0 0, 0 0, center bottom, 0 0;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+            box-shadow: 
+                0 0 60px rgba(255, 20, 147, 0.3),
+                inset 0 -100px 200px rgba(10, 10, 10, 0.8);
+            animation: gridScrollHeader 7.5s linear infinite;
+        }
+
+        header.scrolled {
+            background: rgba(20, 20, 20, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--primary);
+            text-decoration: none;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .cta-btn {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cta-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            background: 
+                linear-gradient(to bottom, rgba(10, 10, 10, 0.3) 0%, var(--dark) 100%),
+                url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1920') center/cover,
+                repeating-linear-gradient(
+                    0deg,
+                    transparent 0px,
+                    transparent 20px,
+                    rgba(255, 20, 147, 0.4) 20px,
+                    rgba(255, 20, 147, 0.4) 22px,
+                    transparent 22px,
+                    transparent 40px
+                ),
+                repeating-linear-gradient(
+                    90deg,
+                    transparent 0px,
+                    transparent 20px,
+                    rgba(255, 20, 147, 0.4) 20px,
+                    rgba(255, 20, 147, 0.4) 22px,
+                    transparent 22px,
+                    transparent 40px
+                );
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, transparent 0%, var(--dark) 70%);
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(180deg, 
+                    transparent 0%, 
+                    rgba(255, 20, 147, 0.1) 20%, 
+                    rgba(147, 51, 234, 0.05) 50%, 
+                    transparent 100%),
+                repeating-linear-gradient(
+                    0deg,
+                    transparent 0px,
+                    transparent 20px,
+                    rgba(255, 20, 147, 0.5) 20px,
+                    rgba(255, 20, 147, 0.5) 22px,
+                    transparent 22px,
+                    transparent 40px
+                ),
+                repeating-linear-gradient(
+                    90deg,
+                    transparent 0px,
+                    transparent 20px,
+                    rgba(255, 20, 147, 0.5) 20px,
+                    rgba(255, 20, 147, 0.5) 22px,
+                    transparent 22px,
+                    transparent 40px
+                ),
+                radial-gradient(ellipse at center, 
+                    rgba(255, 20, 147, 0.15) 0%, 
+                    transparent 50%),
+                linear-gradient(to bottom, 
+                    transparent 0%, 
+                    rgba(10, 10, 10, 0.7) 70%, 
+                    rgba(10, 10, 10, 0.95) 100%);
+            background-position: 0 0, 0 0, 0 0, center, 0 0;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.9;
+            box-shadow: inset 0 0 100px rgba(255, 20, 147, 0.2);
+            animation: gridScrollHero 6s linear infinite;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            padding: 0 2rem;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            text-shadow: 0 4px 30px rgba(0,0,0,0.5);
+        }
+
+        .hero h1 span {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #ccc;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            opacity: 0.9;
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            border: 2px solid rgba(255,255,255,0.3);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.2);
+            border-color: var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-5px) scale(1.08);
+            box-shadow: 0 15px 40px rgba(255, 255, 255, 0.2), 0 5px 15px rgba(0, 0, 0, 0.3);
+            border-color: var(--primary);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 5rem 5%;
+            background: var(--dark);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+        }
+
+        .section-title span {
+            color: var(--primary);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--gray);
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: var(--dark-light);
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            border-color: var(--primary);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .feature-card p {
+            color: var(--gray);
+            font-size: 0.95rem;
+        }
+
+        /* Movies Section */
+        .movies {
+            padding: 5rem 5%;
+            background: linear-gradient(to bottom, var(--dark) 0%, var(--dark-light) 100%);
+        }
+
+        .movies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .movie-card {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            aspect-ratio: 2/3;
+        }
+
+        .movie-card:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+
+        .movie-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .movie-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .movie-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1.5rem;
+            background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, transparent 100%);
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .movie-card:hover .movie-overlay {
+            transform: translateY(0);
+        }
+
+        .movie-overlay h4 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .movie-overlay .quality {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .movie-overlay .rating {
+            color: var(--secondary);
+            font-size: 0.9rem;
+        }
+
+        .movie-quality-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: var(--primary);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            z-index: 5;
+        }
+
+        /* Categories Section */
+        .categories {
+            padding: 5rem 5%;
+            background: var(--dark-light);
+        }
+
+        .categories-grid {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .category-btn {
+            background: rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.1);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .category-btn:hover,
+        .category-btn.active {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 5rem 5%;
+            background: var(--gradient);
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .stat-item h3 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .pricing {
+            padding: 5rem 5%;
+            background: var(--dark);
+        }
+
+        .pricing-intro {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .pricing-intro h2 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+        }
+
+        .pricing-intro h2 span {
+            color: var(--primary);
+        }
+
+        .pricing-intro p {
+            color: var(--gray);
+            font-size: 1.1rem;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: var(--dark-light);
+            border-radius: 20px;
+            padding: 2.5rem;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+        }
+
+        .plan-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #c0c0c0 0%, #a8a8a8 100%);
+            color: #333;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .plan-badge.popular {
+            background: var(--gradient);
+            color: white;
+        }
+
+        .plan-progress {
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+
+        .plan-progress-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+            color: var(--gray);
+        }
+
+        .plan-progress-bar {
+            height: 8px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .plan-progress-fill {
+            height: 100%;
+            border-radius: 10px;
+            transition: width 0.5s ease;
+            position: relative;
+            box-shadow: 0 0 10px currentColor;
+        }
+
+        .pricing-card:nth-child(1) .plan-progress-fill {
+            background: linear-gradient(90deg, #c0c0c0, #e0e0e0);
+            color: #c0c0c0;
+            width: 65%;
+        }
+
+        .pricing-card:nth-child(2) .plan-progress-fill {
+            background: linear-gradient(90deg, #ffd700, #ffec8b);
+            color: #ffd700;
+            width: 78%;
+        }
+
+        .pricing-card:nth-child(3) .plan-progress-fill {
+            background: linear-gradient(90deg, #4b0082, #8a2be2);
+            color: #8a2be2;
+            width: 100%;
+        }
+
+        .pricing-card.featured {
+            border-color: var(--primary);
+        }
+
+        .plan-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #c0c0c0 0%, #a8a8a8 100%);
+            color: #333;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .plan-badge.popular {
+            background: var(--gradient);
+            color: white;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--primary);
+        }
+
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .pricing-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+        }
+
+        .price span {
+            font-size: 1rem;
+            color: var(--gray);
+            font-weight: 400;
+        }
+
+        .pricing-card ul {
+            list-style: none;
+            margin: 2rem 0;
+            text-align: right;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .pricing-card li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+
+        .pricing-card li::before {
+            content: '✓';
+            color: var(--primary);
+            margin-left: 0.5rem;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #0a0a0a;
+            padding: 4rem 5% 2rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--gray);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .social-links a {
+            width: 50px;
+            height: 50px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            color: var(--gray);
+            font-size: 0.9rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(20, 20, 20, 0.98);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1rem;
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .hero-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                width: 100%;
+                max-width: 280px;
+                justify-content: center;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .features-grid,
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-item h3 {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes gridScrollHeader {
+            0% { background-position: 0 0, 0 0, 0 0, center bottom, 0 0; }
+            100% { background-position: 0 0, 60px 0, 60px 0, center bottom, 0 0; }
+        }
+
+        @keyframes gridScrollHero {
+            0% { background-position: 0 0, 0 0, 0 0, center, 0 0; }
+            100% { background-position: 0 0, 40px 0, 40px 0, center, 0 0; }
+        }
+
+        .hero-content {
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        .feature-card {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .feature-card:nth-child(1) { animation-delay: 0.1s; }
+        .feature-card:nth-child(2) { animation-delay: 0.2s; }
+        .feature-card:nth-child(3) { animation-delay: 0.3s; }
+        .feature-card:nth-child(4) { animation-delay: 0.4s; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <a href="#" class="logo">BLACK <span>PINK IPTV</span></a>
+        <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+         <nav>
+             <ul id="nav-menu">
+                 <li><a href="#home">Home</a></li>
+                 <li><a href="#features">Features</a></li>
+                 <li><a href="#movies">Movies</a></li>
+                 <li><a href="#iptv">IPTV Channels</a></li>
+                 <li><a href="#pricing">Subscriptions</a></li>
+                 <li><a href="#contact">Contact</a></li>
+             </ul>
+         </nav>
+         <a href="#pricing" class="cta-btn" onclick="window.open('about:blank','_blank'); window.location.href='https://pl28986983.profitablecpmratenetwork.com/bd/2a/9e/bd2a9ee16acba99be78a29c8e1f9f2db.js';">Start Watching</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Watch Your Favorite Movies<br><span>In High Quality</span></h1>
+            <p>A huge library of movies, series, and IPTV channels in 4K and HDR quality. Enjoy an amazing entertainment experience from your home without buffering or waiting.</p>
+            <div class="hero-btns">
+                <a href="#pricing" class="btn-primary">
+                    <span>▶</span> Watch Now
+                </a>
+                <a href="#features" class="btn-secondary">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <h2 class="section-title">Why Choose <span>BLACK PINK IPTV</span></h2>
+        <p class="section-subtitle">We provide you with the best movie and TV channel viewing experience</p>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎬</div>
+                <h3>High Quality</h3>
+                <p>Watch your movies and channels in 4K HDR quality with Dolby Atmos sound for a true cinematic experience</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📡</div>
+                <h3>Live Broadcasting</h3>
+                <p>Over 10,000 live TV channels from around the world without buffering</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Streaming Speed</h3>
+                <p>Instant download without waiting. Watch immediately after clicking</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>Device Compatible</h3>
+                <p>Watch on TV, computer, tablet, and phone anytime and anywhere</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movies Section -->
+    <section class="movies" id="movies">
+        <h2 class="section-title">Featured <span>Movies</span></h2>
+        <p class="section-subtitle">Latest Arabic and International Movies</p>
+        
+        <div class="categories">
+            <div class="categories-grid">
+                <button class="category-btn active">All</button>
+                <button class="category-btn">Action</button>
+                <button class="category-btn">Drama</button>
+                <button class="category-btn">Comedy</button>
+                <button class="category-btn">Horror</button>
+                <button class="category-btn">Sci-Fi</button>
+            </div>
+        </div>
+        
+        <br>
+        
+            <div class="movies-grid">
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400" alt="Movie">
+                <span class="movie-quality-badge">4K</span>
+                <div class="movie-overlay">
+                    <span class="quality">4K HDR</span>
+                    <h4>The Movie</h4>
+                    <span class="rating">★ 8.5</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=400" alt="Movie">
+                <span class="movie-quality-badge">4K</span>
+                <div class="movie-overlay">
+                    <span class="quality">4K HDR</span>
+                    <h4>Space Movie</h4>
+                    <span class="rating">★ 9.2</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?w=400" alt="Movie">
+                <span class="movie-quality-badge">FHD</span>
+                <div class="movie-overlay">
+                    <span class="quality">FHD</span>
+                    <h4>The Cat Film</h4>
+                    <span class="rating">★ 7.8</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?w=400" alt="Movie">
+                <span class="movie-quality-badge">4K</span>
+                <div class="movie-overlay">
+                    <span class="quality">4K HDR</span>
+                    <h4>The Strange Doctor</h4>
+                    <span class="rating">★ 8.9</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1605806616949-1e87b487bc2a?w=400" alt="Movie">
+                <span class="movie-quality-badge">HD</span>
+                <div class="movie-overlay">
+                    <span class="quality">HD</span>
+                    <h4>The Tenant</h4>
+                    <span class="rating">★ 7.5</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=400" alt="Movie">
+                <span class="movie-quality-badge">4K</span>
+                <div class="movie-overlay">
+                    <span class="quality">4K HDR</span>
+                    <h4>Darkness</h4>
+                    <span class="rating">★ 8.1</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=400" alt="Movie">
+                <span class="movie-quality-badge">FHD</span>
+                <div class="movie-overlay">
+                    <span class="quality">FHD</span>
+                    <h4>The Explorer</h4>
+                    <span class="rating">★ 8.3</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=400" alt="Movie">
+                <span class="movie-quality-badge">4K</span>
+                <div class="movie-overlay">
+                    <span class="quality">4K HDR</span>
+                    <h4>The Giant</h4>
+                    <span class="rating">★ 9.0</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IPTV Section -->
+    <section class="movies" id="iptv">
+        <h2 class="section-title">IPTV <span>Channels</span></h2>
+        <p class="section-subtitle">Over 10,000 live TV channels from around the world</p>
+        
+        <div class="categories">
+            <div class="categories-grid">
+                <button class="category-btn active">All</button>
+                <button class="category-btn">Sports</button>
+                <button class="category-btn">News</button>
+                <button class="category-btn">Movies</button>
+                <button class="category-btn">Kids</button>
+                <button class="category-btn">Documentaries</button>
+            </div>
+        </div>
+        
+        <br>
+        
+        <div class="movies-grid">
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=400" alt="Channel">
+                <span class="movie-quality-badge">HD</span>
+                <div class="movie-overlay">
+                    <span class="quality">HD</span>
+                    <h4>beIN Sports 1</h4>
+                    <span class="rating">Live</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400" alt="Channel">
+                <span class="movie-quality-badge">4K</span>
+                <div class="movie-overlay">
+                    <span class="quality">4K</span>
+                    <h4>Al Jazeera</h4>
+                    <span class="rating">Live</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=400" alt="Channel">
+                <span class="movie-quality-badge">FHD</span>
+                <div class="movie-overlay">
+                    <span class="quality">FHD</span>
+                    <h4>MBC 1</h4>
+                    <span class="rating">Live</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1590766943052-b0904d8ab1d4?w=400" alt="Channel">
+                <span class="movie-quality-badge">HD</span>
+                <div class="movie-overlay">
+                    <span class="quality">HD</span>
+                    <h4>OSN Movies</h4>
+                    <span class="rating">Live</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?w=400" alt="Channel">
+                <span class="movie-quality-badge">4K</span>
+                <div class="movie-overlay">
+                    <span class="quality">4K</span>
+                    <h4>National Geographic</h4>
+                    <span class="rating">Live</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1613657155014-3344b91556ad?w=400" alt="Channel">
+                <span class="movie-quality-badge">FHD</span>
+                <div class="movie-overlay">
+                    <span class="quality">FHD</span>
+                    <h4>Cartoon Network</h4>
+                    <span class="rating">Live</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1593345489534-swimsuits?w=400" alt="Channel">
+                <span class="movie-quality-badge">HD</span>
+                <div class="movie-overlay">
+                    <span class="quality">HD</span>
+                    <h4>Sky News</h4>
+                    <span class="rating">Live</span>
+                </div>
+            </div>
+            <div class="movie-card">
+                <img src="https://images.unsplash.com/photo-1574071318508-6f59d65c789e?w=400" alt="Channel">
+                <span class="movie-quality-badge">4K</span>
+                <div class="movie-overlay">
+                    <span class="quality">4K</span>
+                    <h4>HBO</h4>
+                    <span class="rating">Live</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>+50,000</h3>
+                <p>Movies & Series</p>
+            </div>
+            <div class="stat-item">
+                <h3>+10K</h3>
+                <p>IPTV Channels</p>
+            </div>
+            <div class="stat-item">
+                <h3>4K</h3>
+                <p>Video Quality</p>
+            </div>
+            <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Live Streaming</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="pricing-intro">
+            <h2><span> BLACK PINK IPTV </span> Offers the Best Subscription Plans</h2>
+            <p>Choose the plan that suits you and enjoy a unique viewing experience with exclusive content</p>
+        </div>
+        
+        <div class="pricing-grid">
+            <!-- Silver Plan -->
+            <div class="pricing-card">
+                <div class="plan-badge">Silver</div>
+                <h3>Silver Plan</h3>
+                <div class="price">19.99$<span>/month</span></div>
+                <ul>
+                    <li><strong>Duration:</strong> 1 month</li>
+                    <li><strong>Price:</strong> 19.99$</li>
+                    <li><strong>Notes:</strong> Instant activation</li>
+                    <li>Premium Server</li>
+                    <li>22,000+ Channels</li>
+                    <li>150,000+ Movies & Series</li>
+                    <li>4K / FHD / HD Quality</li>
+                    <li>All Local Channels</li>
+                    <li>Anti-Freezing™ Technology</li>
+                    <li>Electronic TV Guide (EPG)</li>
+                    <li>Additional Services: PPV, Catch-Up</li>
+                    <li>Technical Support: 7/7</li>
+                    <li>Extras: Adult Channels, Free Paid Apps</li>
+                    <li>1 Device</li>
+                    <li>HD Quality</li>
+                    <li>Basic Channels</li>
+                </ul>
+                <a href="#" class="btn-secondary" onclick="window.open('about:blank','_blank'); window.location.href='https://pl28986983.profitablecpmratenetwork.com/bd/2a/9e/bd2a9ee16acba99be78a29c8e1f9f2db.js';">Subscribe Now</a>
+            </div>
+
+            <!-- Gold Plan -->
+            <div class="pricing-card">
+                <div class="plan-badge">Gold</div>
+                <h3>Gold Plan</h3>
+                <div class="price">29.99$<span>/3 months</span></div>
+                <ul>
+                    <li><strong>Duration:</strong> 3 months</li>
+                    <li><strong>Price:</strong> 29.99$</li>
+                    <li><strong>Notes:</strong> Instant activation</li>
+                    <li>Premium Server</li>
+                    <li>22,000+ Channels</li>
+                    <li>150,000+ Movies & Series</li>
+                    <li>4K / FHD / HD Quality</li>
+                    <li>All Local Channels</li>
+                    <li>Anti-Freezing™ Technology</li>
+                    <li>Electronic TV Guide (EPG)</li>
+                    <li>Additional Services: PPV, Catch-Up</li>
+                    <li>Technical Support: 7/7</li>
+                    <li>Extras: Adult Channels, Free Paid Apps</li>
+                    <li>2 Devices</li>
+                    <li>FHD Quality</li>
+                    <li>+2000 IPTV Channels</li>
+                </ul>
+                <a href="#" class="btn-secondary" onclick="window.open('about:blank','_blank'); window.location.href='https://pl28986983.profitablecpmratenetwork.com/bd/2a/9e/bd2a9ee16acba99be78a29c8e1f9f2db.js';">Subscribe Now</a>
+            </div>
+
+            <!-- Diamond Plan (Most Popular) -->
+            <div class="pricing-card featured">
+                <div class="plan-badge popular">Diamond - Most Popular</div>
+                <h3>Diamond Plan</h3>
+                <div class="price">59.99$<span>/year</span></div>
+                <ul>
+                    <li><strong>Duration:</strong> 1 year</li>
+                    <li><strong>Price:</strong> 59.99$</li>
+                    <li><strong>Notes:</strong> Most Popular + Instant activation</li>
+                    <li>Premium Server</li>
+                    <li>22,000+ Channels</li>
+                    <li>150,000+ Movies & Series</li>
+                    <li>4K / FHD / HD Quality</li>
+                    <li>All Local Channels</li>
+                    <li>Anti-Freezing™ Technology</li>
+                    <li>Electronic TV Guide (EPG)</li>
+                    <li>Additional Services: PPV, Catch-Up</li>
+                    <li>Technical Support: 7/7</li>
+                    <li>Extras: Adult Channels, Free Paid Apps</li>
+                    <li>5 Devices</li>
+                    <li>4K HDR Quality</li>
+                    <li>Exclusive Content</li>
+                    <li>Download for Offline Viewing</li>
+                    <li>All IPTV Channels</li>
+                    <li>Live Events Streaming</li>
+                    <li>Priority Support 24/7</li>
+                </ul>
+                <a href="#" class="btn-primary" onclick="window.open('about:blank','_blank'); window.location.href='https://pl28986983.profitablecpmratenetwork.com/bd/2a/9e/bd2a9ee16acba99be78a29c8e1f9f2db.js';">Subscribe Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-logo">BLACK PINK IPTV</div>
+            <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Help</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="social-links">
+                <a href="#">📘</a>
+                <a href="#">📸</a>
+                <a href="#">🐦</a>
+                <a href="#">📺</a>
+            </div>
+            <p class="copyright">© 2024 BLACK PINK IPTV - All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Category buttons
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+                // Close mobile menu
+                document.getElementById('nav-menu').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
